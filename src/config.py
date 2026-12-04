@@ -47,3 +47,26 @@ SEARCH_CACHE_TTL_SECONDS = 15 * 60 # safety net for pool changes made outside th
 # Browser origins allowed to call the API. Vite dev server defaults to 5173; add the deployed frontend URL here.
 CORS_ALLOWED_ORIGINS = ["http://localhost:5173", "http://127.0.0.1:5173"]
 
+#Bucketing 
+# ---- Job families (domain bucketing) ----------------------------------------
+# One key per family. The text after the key is what the labeler prompt shows the LLM.
+FAMILY_DESCRIPTIONS: dict[str, str] = {
+    "technology": "software, data and AI, DevOps and cloud, QA and testing, IT support, security",
+    "engineering_science": "engineering that is not software (mechanical, civil, electrical, chemical) and lab or research science",
+    "product_project": "product management, project and program management, agile delivery",
+    "design_creative": "UX and UI design, graphic design, video, creative and content production",
+    "sales_bizdev": "sales, account management, business development, partnerships",
+    "marketing_comms": "marketing, brand, growth, PR, communications, social media",
+    "finance_accounting": "accounting, audit, tax, banking, investment, financial analysis",
+    "strategy_consulting": "consulting, strategy, business analysis, market research",
+    "operations_supply_chain": "operations, logistics, procurement, supply chain, production",
+    "general_management": "executives, founders and general managers who run a whole business or unit",
+    "hr_recruiting": "human resources, recruiting, talent acquisition, people operations",
+    "customer_support": "customer support, customer service, customer success, call center",
+    "legal_compliance": "law, legal, compliance, risk, regulatory",
+    "education_training": "teaching, academic instruction, corporate training",
+    "healthcare_life_sciences": "doctors, nurses, pharmacy, clinical work, pharma, biotech, public health",
+    "other": "a real job function that is not in this list",
+}
+STANDARD_FAMILIES: tuple[str, ...] = tuple(FAMILY_DESCRIPTIONS)
+MAX_FAMILIES_PER_JOB = 2
