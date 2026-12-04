@@ -127,4 +127,5 @@ class WorkExperience(Base):
     title = Column(String, nullable=False)
     company_name = Column(String, nullable=True)
     duration_years = Column(Float, nullable=False)
+    families = Column(JSON(none_as_null=True), nullable=True) 
     created_at = Column(DateTime(timezone=True), default=lambda: datetime.now(timezone.utc))
