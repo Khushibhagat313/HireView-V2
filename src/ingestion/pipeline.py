@@ -4,6 +4,8 @@ from src.ingestion.sectioner import split_sections
 from src.ingestion.normalizer import normalize_skills
 from src.embedding.embedder import embed_documents
 from src.db.store import save_ingested_resume
+from src.agents.family_labeler import safe_label_job_families 
+
 
 FIELD_TYPES = [
     "summary_text",
@@ -41,6 +43,7 @@ def store_sectioned_resume(company_id: str, sectioned, job_posting_id: str = Non
         "skills": normalized_skills,
         "expires_at": expires_at,
     }
+    families_per_job = safe_label_job_families(sectioned.work_experience)
 
     return save_ingested_resume(
         company_id,
@@ -50,8 +53,13 @@ def store_sectioned_resume(company_id: str, sectioned, job_posting_id: str = Non
         certifications=[{"name": c.name, "issuer": c.issuer, "tier": c.tier} for c in sectioned.certifications],
         links=[{"link_type": l.link_type, "url": l.url, "label": l.label} for l in sectioned.links],
         work_experience=[
-            {"title": w.title, "company_name": w.company_name, "duration_years": w.duration_years}
-            for w in sectioned.work_experience
+            {
+                "title": w.title,
+                "company_name": w.company_name,
+                "duration_years": w.duration_years,
+                "families": families,
+            }
+            for w, families in zip(sectioned.work_experience, families_per_job)
         ],
         job_posting_id=job_posting_id,
     )
