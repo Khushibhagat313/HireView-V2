@@ -12,8 +12,10 @@ class AIServiceError(Exception):
     """The LLM returned unusable output even after a retry."""
 
 
-def call_llm(prompt: str, json_mode: bool = False) -> str:
+def call_llm(prompt: str, json_mode: bool = False, temperature: float | None = None) -> str:
     kwargs = {"response_format": {"type": "json_object"}} if json_mode else {}
+    if temperature is not None:
+        kwargs["temperature"] = temperature
     response = client.chat.completions.create(
         model=os.environ["GROQ_MODEL"],
         messages=[{"role": "user", "content": prompt}],
