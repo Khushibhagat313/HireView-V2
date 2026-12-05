@@ -16,8 +16,8 @@ Families (use exactly these keys):
 {family_list}
 
 Rules:
-1. Label the work that was done, not the industry of the employer. A developer at a bank is "technology".
-2. Give one family. Give a second only if the job clearly mixes two functions. Put the main one first. Never give more than two.
+1. Label the work that was done, not the industry of the employer. A pure software developer at a bank is only "technology".
+2. Give one family for a single-function role. Give two families whenever a role blends two functions — especially when data, analytics, engineering, or quantitative work is paired with finance, healthcare, marketing, HR, sales, strategy, product, or support (include both that domain family and "technology"). Put the main one first. Never give more than two.
 3. A manager gets the family they manage. Use "general_management" only for executives, founders and general managers who run a whole business.
 4. If the work is real but not in the list, return ["other"].
 5. If you cannot tell from the title and company, return [].
