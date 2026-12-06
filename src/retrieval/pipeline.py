@@ -85,7 +85,7 @@ def _score_pool(company_id: str, jd_text: str, job_posting_id: str = None) -> li
     for resume_id in kept_ids:
         resume = resumes[resume_id]
         work_experience = [
-            SimpleNamespace(title=w.title, duration_years=w.duration_years)
+            SimpleNamespace(title=w.title, duration_years=w.duration_years, families=w.families)
             for w in work_experiences[resume_id]
         ]
         if check_eligibility(resume, jd, work_experience):

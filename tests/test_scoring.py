@@ -109,9 +109,9 @@ def test_anti_keyword_stuffing():
 
 def test_gate_counts_total_years():
     resume = SimpleNamespace(graduation_year=2020)
-    jd = SimpleNamespace(eligible_graduation_years=[], min_years_experience=3.0, job_title="Backend Developer")
-    assert check_eligibility(resume, jd, [SimpleNamespace(title="Nurse", duration_years=4.0)])
-    assert not check_eligibility(resume, jd, [SimpleNamespace(title="Backend Developer", duration_years=2.0)])
+    jd = SimpleNamespace(eligible_graduation_years=[], min_years_experience=3.0, job_title="Backend Developer", family=None)
+    assert check_eligibility(resume, jd, [SimpleNamespace(title="Nurse", duration_years=4.0, families=None)])
+    assert not check_eligibility(resume, jd, [SimpleNamespace(title="Backend Developer", duration_years=2.0, families=None)])
 
 
 def test_blend_weight_zero_changes_nothing():
