@@ -1,8 +1,11 @@
 import hashlib
 import threading
+import logging
 import time
 from collections import OrderedDict
 from types import SimpleNamespace
+
+logger = logging.getLogger(__name__)
 
 from src.agents.jd_parser import parse_jd
 from src.retrieval.query_builder import build_queries
@@ -10,7 +13,7 @@ from src.retrieval.searcher import search_candidates
 from src.embedding.reranker import rerank
 from src.db.store import get_resumes, get_work_experiences_many, get_certifications_many, get_candidates
 from src.ingestion.normalizer import normalize_skills
-from src.scoring.eligibility import check_eligibility
+from src.scoring.eligibility import filter_eligible, funnel_counts
 from src.scoring.facets import build_facet_queries, get_raw_facet_scores, compute_composite
 from src.scoring.skill_matcher import hybrid_skill_score
 from src.scoring.cert_relevance import compute_max_cert_boost
@@ -71,31 +74,45 @@ def best_resume_per_candidate(results: list[dict]) -> list[dict]:
 def _score_pool(company_id: str, jd_text: str, job_posting_id: str = None) -> list[dict]:
     jd = parse_jd(jd_text)
     queries = build_queries(jd)
-    resume_ids = search_candidates(company_id, queries, job_posting_id=job_posting_id)
+    resume_ids = list(search_candidates(company_id, queries, job_posting_id=job_posting_id))
+    if not resume_ids:
+        return []
 
-    reranked = rerank(company_id, jd.hyde_text, resume_ids)
+    resumes = get_resumes(company_id, resume_ids)
+    work_rows = get_work_experiences_many(company_id, resume_ids)
+
+    # Plain objects for the gate, matching by string id so UUID vs str never mismatches.
+    resumes_by_id = {str(resume_id): resume for resume_id, resume in resumes.items()}
+    work_by_id = {
+        str(resume_id): [
+            SimpleNamespace(title=w.title, duration_years=w.duration_years, families=w.families)
+            for w in rows
+        ]
+        for resume_id, rows in work_rows.items()
+    }
+
+    eligible_ids, gate_results = filter_eligible(resume_ids, resumes_by_id, work_by_id, jd)
+    if len(gate_results) < len(resume_ids):
+        logger.warning("the gate skipped %d retrieved ids that have no resume row", len(resume_ids) - len(gate_results))
+    logger.info(
+        "search funnel: jd_family=%s retrieved=%d %s",
+        jd.family, len(resume_ids), funnel_counts(gate_results),
+    )
+
+    reranked = rerank(company_id, jd.hyde_text, eligible_ids) if eligible_ids else []
     rerank_scores = {str(resume_id): score for resume_id, score in reranked}
     kept_ids = [str(resume_id) for resume_id, _ in reranked[:RERANK_KEEP_TOP_N]]
+    if not kept_ids:
+        return []
 
-    resumes = get_resumes(company_id, kept_ids)
-    work_experiences = get_work_experiences_many(company_id, kept_ids)
     certifications_by_resume = get_certifications_many(company_id, kept_ids)
-
-    eligible = []
-    for resume_id in kept_ids:
-        resume = resumes[resume_id]
-        work_experience = [
-            SimpleNamespace(title=w.title, duration_years=w.duration_years, families=w.families)
-            for w in work_experiences[resume_id]
-        ]
-        if check_eligibility(resume, jd, work_experience):
-            eligible.append((resume_id, resume, work_experience))
-
-    candidates = get_candidates(company_id, [str(resume.candidate_id) for _, resume, _ in eligible])
+    candidates = get_candidates(company_id, [str(resumes_by_id[rid].candidate_id) for rid in kept_ids])
     facet_queries = build_facet_queries(jd)
 
     results = []
-    for resume_id, resume, work_experience in eligible:
+    for resume_id in kept_ids:
+        resume = resumes_by_id[resume_id]
+        work_experience = work_by_id[resume_id]
         facet_scores = get_raw_facet_scores(company_id, resume_id, facet_queries)
 
         hybrid = None
