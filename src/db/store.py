@@ -242,3 +242,21 @@ def list_resumes(company_id: str) -> list[tuple[Resume, Candidate]]:
             .order_by(Resume.created_at.desc())
             .all()
         )
+
+def get_unlabeled_work_experiences(company_id: str, include_empty: bool = False):
+    """Jobs the backfill should label: families is NULL, and also [] when include_empty is True."""
+    with get_session_ctx() as session:
+        rows = session.query(WorkExperience).filter(WorkExperience.company_id == company_id).all()
+    return [r for r in rows if r.families is None or (include_empty and r.families == [])]
+
+
+def update_work_experience_families(company_id: str, entry_id, families):
+    """Save the labels of one job. families is a list of keys, [] or None."""
+    with get_session_ctx() as session:
+        row = (
+            session.query(WorkExperience)
+            .filter(WorkExperience.company_id == company_id, WorkExperience.id == entry_id)
+            .one()
+        )
+        row.families = families
+        session.commit()

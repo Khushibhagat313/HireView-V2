@@ -1,4 +1,5 @@
-from pydantic import BaseModel, model_validator
+from pydantic import BaseModel, model_validator, field_validator
+from src.families import clean_families
 
 class Certification(BaseModel):
     name: str
@@ -14,6 +15,12 @@ class WorkExperienceEntry(BaseModel):
     title: str
     company_name: str | None = None
     duration_years: float
+    families: list[str] | None = None
+
+    @field_validator("families", mode="before")
+    @classmethod
+    def _clean_families(cls, value):
+        return clean_families(value)
 
 class SectionedResume(BaseModel):
     candidate_name: str

@@ -4,6 +4,7 @@ from pydantic import ValidationError
 from groq import BadRequestError
 from src.agents.llm_client import AIServiceError, call_llm
 from src.schemas.job import JDRequirements
+from src.agents.family_labeler import safe_label_jd_family
 
 JD_PROMPT = """You are given the raw text of a job description, which likely contains a mix of actual requirements and unrelated boilerplate (company culture, benefits, equal-opportunity statements).
 
@@ -34,6 +35,7 @@ def parse_jd(text: str) -> JDRequirements:
             raw = call_llm(prompt, json_mode=True)
             data = json.loads(raw)
             result = JDRequirements(**data)
+            result = result.model_copy(update={"family": safe_label_jd_family(text)})
             _jd_cache[jd_hash] = result
             return result
         except (json.JSONDecodeError, ValidationError, BadRequestError, AIServiceError) as e:

@@ -28,7 +28,8 @@
         2025,
         2026
       ],
-      "hyde_text": "Junior Backend Developer with 1+ year of API development experience in fintech environments. Python, FastAPI, PostgreSQL, SQL, Git, Docker, Redis, SQLAlchemy. Software Engineer at XYZ Fintech (Jan 2025 \u2013 Present): \u2022 Designed and implemented RESTful APIs with FastAPI that handled 50k+ requests/day. \u2022 Optimized PostgreSQL queries, reducing latency by 35%. \u2022 Collaborated with frontend team to integrate API endpoints into React app."
+      "hyde_text": "Junior Backend Developer with 1+ year of API development experience in fintech environments. Python, FastAPI, PostgreSQL, SQL, Git, Docker, Redis, SQLAlchemy. Software Engineer at XYZ Fintech (Jan 2025 – Present): • Designed and implemented RESTful APIs with FastAPI that handled 50k+ requests/day. • Optimized PostgreSQL queries, reducing latency by 35%. • Collaborated with frontend team to integrate API endpoints into React app.",
+      "family": "technology"
     },
     "parse_s": 2.1993011999875307
   },
@@ -59,7 +60,8 @@
         2025,
         2026
       ],
-      "hyde_text": "Seasoned early-career engineer with a strong background in Python async web services and database optimization.\nSkills: Python, FastAPI, PostgreSQL, SQL tuning, unit testing, Git.\nExperience: Software Engineer Intern, PaymentTech (2023-2024) \u2013 \u2022 Developed async REST APIs in FastAPI with OpenAPI docs \u2022 Optimized Postgres queries, reducing latency by 30% \u2022 Implemented unit tests and participated in peer reviews"
+      "hyde_text": "Seasoned early-career engineer with a strong background in Python async web services and database optimization.\nSkills: Python, FastAPI, PostgreSQL, SQL tuning, unit testing, Git.\nExperience: Software Engineer Intern, PaymentTech (2023-2024) – • Developed async REST APIs in FastAPI with OpenAPI docs • Optimized Postgres queries, reducing latency by 30% • Implemented unit tests and participated in peer reviews",
+      "family": "technology"
     },
     "parse_s": 2.226950000040233
   },
@@ -88,7 +90,8 @@
         2025,
         2026
       ],
-      "hyde_text": "Dynamic backend engineer with 1+ year of experience building production services that power third\u2011party applications. Skills: SQL, relational database optimization, unit testing, rapid stack onboarding, clean code practices. Experience: XYZ Corp \u2013 Backend Engineer (Jan 2025 \u2013 Dec 2025): \u2022 Delivered a high\u2011availability API serving 3\u202fM daily requests. \u2022 Resolved a critical slow\u2011query issue cutting latency by 60%. \u2022 Implemented comprehensive unit tests covering 85% of new features."
+      "hyde_text": "Dynamic backend engineer with 1+ year of experience building production services that power third‑party applications. Skills: SQL, relational database optimization, unit testing, rapid stack onboarding, clean code practices. Experience: XYZ Corp – Backend Engineer (Jan 2025 – Dec 2025): • Delivered a high‑availability API serving 3 M daily requests. • Resolved a critical slow‑query issue cutting latency by 60%. • Implemented comprehensive unit tests covering 85% of new features.",
+      "family": "technology"
     },
     "parse_s": 3.0824716000352055
   },
@@ -118,7 +121,8 @@
       "min_years_experience": 5.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Senior Full Stack Engineer with 5+ years of experience building high-traffic web applications. Skills: React, Node.js, TypeScript, AWS, SQL/NoSQL, Terraform, GraphQL, Docker, CI/CD. Experience: Lead Full Stack Engineer at TechCorp (2021\u20112024). \u2022 Designed and launched a multi\u2011tenant SaaS platform with 90% uptime. \u2022 Implemented CI/CD pipelines that cut deployment time by 40%. \u2022 Mentored 4 junior engineers and led design reviews."
+      "hyde_text": "Senior Full Stack Engineer with 5+ years of experience building high-traffic web applications. Skills: React, Node.js, TypeScript, AWS, SQL/NoSQL, Terraform, GraphQL, Docker, CI/CD. Experience: Lead Full Stack Engineer at TechCorp (2021‑2024). • Designed and launched a multi‑tenant SaaS platform with 90% uptime. • Implemented CI/CD pipelines that cut deployment time by 40%. • Mentored 4 junior engineers and led design reviews.",
+      "family": "technology"
     },
     "parse_s": 1.8294930001720786
   },
@@ -150,7 +154,8 @@
       "min_years_experience": 5.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned web engineer with 7+ years leading end\u2011to\u2011end delivery of customer\u2011facing products using React, TypeScript, Node.js, and AWS.\nSkills: React, TypeScript, Node.js, AWS, Design review, Mentoring, CI/CD, Docker.\nExperience: Senior Frontend Engineer, Acme Corp (2018\u20112024) \u2022 Architected a modular React component library for 10+ teams \u2022 Built and maintained TypeScript/Node.js microservices on AWS Lambda and RDS \u2022 Implemented automated CI/CD pipelines with GitHub Actions and Terraform, cutting deployment time by 60%."
+      "hyde_text": "Seasoned web engineer with 7+ years leading end‑to‑end delivery of customer‑facing products using React, TypeScript, Node.js, and AWS.\nSkills: React, TypeScript, Node.js, AWS, Design review, Mentoring, CI/CD, Docker.\nExperience: Senior Frontend Engineer, Acme Corp (2018‑2024) • Architected a modular React component library for 10+ teams • Built and maintained TypeScript/Node.js microservices on AWS Lambda and RDS • Implemented automated CI/CD pipelines with GitHub Actions and Terraform, cutting deployment time by 60%.",
+      "family": "technology"
     },
     "parse_s": 2.3546905999537557
   },
@@ -170,7 +175,8 @@
       "min_years_experience": 5.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned software engineer with 5+ years delivering end\u2011to\u2011end production features across front\u2011end, services, data, and deployment, scaling systems and improving code quality. Skills: full\u2011stack development, production deployment, monitoring, system scaling, codebase refactoring. Experience: Senior Software Engineer, XYZ Corp (2018\u20112023)\n\u2022 Designed and launched a real\u2011time analytics platform serving 5M users daily, reducing latency by 40%.\n\u2022 Led cross\u2011functional team to refactor legacy API, improving maintainability and cutting technical debt.\n\u2022 Implemented automated CI/CD pipelines and monitoring dashboards, cutting deployment time by 70%. "
+      "hyde_text": "Seasoned software engineer with 5+ years delivering end‑to‑end production features across front‑end, services, data, and deployment, scaling systems and improving code quality. Skills: full‑stack development, production deployment, monitoring, system scaling, codebase refactoring. Experience: Senior Software Engineer, XYZ Corp (2018‑2023)\n• Designed and launched a real‑time analytics platform serving 5M users daily, reducing latency by 40%.\n• Led cross‑functional team to refactor legacy API, improving maintainability and cutting technical debt.\n• Implemented automated CI/CD pipelines and monitoring dashboards, cutting deployment time by 70%. ",
+      "family": "technology"
     },
     "parse_s": 4.710299199912697
   },
@@ -199,7 +205,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "A results\u2011driven Data Scientist with 3 years of experience building production ML pipelines for search and personalization. Skills: Python, PyTorch, TensorFlow, Pandas, Scikit\u2011Learn, SQL, MLflow, Docker. Experience: Senior ML Engineer at XYZ Corp (2021\u2011Present) \u2013 Built a scalable recommendation engine with PyTorch; optimized feature pipelines in Pandas; deployed models using Docker and MLflow, cutting inference latency by 30%."
+      "hyde_text": "A results‑driven Data Scientist with 3 years of experience building production ML pipelines for search and personalization. Skills: Python, PyTorch, TensorFlow, Pandas, Scikit‑Learn, SQL, MLflow, Docker. Experience: Senior ML Engineer at XYZ Corp (2021‑Present) – Built a scalable recommendation engine with PyTorch; optimized feature pipelines in Pandas; deployed models using Docker and MLflow, cutting inference latency by 30%.",
+      "family": "technology"
     },
     "parse_s": 10.848367700120434
   },
@@ -226,7 +233,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned Machine Learning Engineer with 3+ years of experience building ranking and recommendation models, skilled in PyTorch, pandas, scikit-learn, SQL, MLflow, Docker, and NLP.\nSkills: PyTorch, pandas, scikit-learn, SQL, MLflow, Docker, NLP.\nExperience: Senior ML Engineer at XYZ Corp.\n\u2022 Designed and trained neural ranking models achieving 12% lift in CTR.\n\u2022 Developed end\u2011to\u2011end data pipeline using pandas and SQL.\n\u2022 Deployed models with Docker and monitored via MLflow."
+      "hyde_text": "Seasoned Machine Learning Engineer with 3+ years of experience building ranking and recommendation models, skilled in PyTorch, pandas, scikit-learn, SQL, MLflow, Docker, and NLP.\nSkills: PyTorch, pandas, scikit-learn, SQL, MLflow, Docker, NLP.\nExperience: Senior ML Engineer at XYZ Corp.\n• Designed and trained neural ranking models achieving 12% lift in CTR.\n• Developed end‑to‑end data pipeline using pandas and SQL.\n• Deployed models with Docker and monitored via MLflow.",
+      "family": "technology"
     },
     "parse_s": 10.954355099936947
   },
@@ -253,7 +261,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "John Doe is a data scientist with 3+ years of experience in machine learning, model deployment, and NLP ranking. Skills: Python, scikit-learn, PyTorch/TensorFlow, model deployment, NLP, ranking algorithms, data analysis. Experience: Senior Data Scientist at XYZ Corp (2021\u20112023): \u2022 Built and deployed a customer churn prediction model that increased retention by 15%; \u2022 Developed an NLP-based recommendation engine; \u2022 Led cross-functional team to translate models into actionable insights for product managers."
+      "hyde_text": "John Doe is a data scientist with 3+ years of experience in machine learning, model deployment, and NLP ranking. Skills: Python, scikit-learn, PyTorch/TensorFlow, model deployment, NLP, ranking algorithms, data analysis. Experience: Senior Data Scientist at XYZ Corp (2021‑2023): • Built and deployed a customer churn prediction model that increased retention by 15%; • Developed an NLP-based recommendation engine; • Led cross-functional team to translate models into actionable insights for product managers.",
+      "family": "technology"
     },
     "parse_s": 10.859574599890038
   },
@@ -283,7 +292,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Senior DevOps & Cloud Engineer with 4+ years of experience building scalable AWS infrastructure.\nSkills: Docker, Kubernetes, Terraform, CI/CD, AWS, Helm, Prometheus, Grafana, Python, Bash.\nExperience: Senior DevOps Engineer at TechCorp (2020-2023).\n- Designed and implemented CI/CD pipelines using Jenkins and GitHub Actions.\n- Managed Kubernetes clusters across AWS EKS, reducing deployment time by 30%.\n- Automated infrastructure provisioning with Terraform and AWS CloudFormation."
+      "hyde_text": "Senior DevOps & Cloud Engineer with 4+ years of experience building scalable AWS infrastructure.\nSkills: Docker, Kubernetes, Terraform, CI/CD, AWS, Helm, Prometheus, Grafana, Python, Bash.\nExperience: Senior DevOps Engineer at TechCorp (2020-2023).\n- Designed and implemented CI/CD pipelines using Jenkins and GitHub Actions.\n- Managed Kubernetes clusters across AWS EKS, reducing deployment time by 30%.\n- Automated infrastructure provisioning with Terraform and AWS CloudFormation.",
+      "family": "technology"
     },
     "parse_s": 15.145711600081995
   },
@@ -310,7 +320,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Accomplished Site Reliability Engineer with 5 years delivering highly available AWS cloud workloads, Kubernetes orchestration, Terraform IaC, and CI/CD pipelines.\nSkills: AWS, Kubernetes, Terraform, CI/CD, Helm, Prometheus, Bash, Python.\nSenior SRE at XYZ Corp (2021\u2011present): \u2022 Managed Kubernetes clusters for 200+ services, reducing deployment time by 30%; \u2022 Implemented Terraform modules to provision AWS resources with <1% drift; \u2022 Built automated GitHub Actions pipelines delivering 24/7 releases."
+      "hyde_text": "Accomplished Site Reliability Engineer with 5 years delivering highly available AWS cloud workloads, Kubernetes orchestration, Terraform IaC, and CI/CD pipelines.\nSkills: AWS, Kubernetes, Terraform, CI/CD, Helm, Prometheus, Bash, Python.\nSenior SRE at XYZ Corp (2021‑present): • Managed Kubernetes clusters for 200+ services, reducing deployment time by 30%; • Implemented Terraform modules to provision AWS resources with <1% drift; • Built automated GitHub Actions pipelines delivering 24/7 releases.",
+      "family": "technology"
     },
     "parse_s": 13.005071800202131
   },
@@ -335,7 +346,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Accomplished Site Reliability Engineer with over 5 years of managing production workloads and automating cloud infrastructure to achieve zero-downtime deployments. Skills: Infrastructure as Code (Terraform, Pulumi), Cloud platforms (AWS, GCP), CI/CD pipelines, Reliability monitoring (Prometheus, Grafana), Container orchestration (Kubernetes). Experience: Senior SRE at XYZ Corp \u2013 \u2022 Designed and deployed IaC for 100+ instances, reducing provisioning time by 70%; \u2022 Implemented automated reliability dashboards; \u2022 Led incident post-mortems improving MTTR from 3h to 30m."
+      "hyde_text": "Accomplished Site Reliability Engineer with over 5 years of managing production workloads and automating cloud infrastructure to achieve zero-downtime deployments. Skills: Infrastructure as Code (Terraform, Pulumi), Cloud platforms (AWS, GCP), CI/CD pipelines, Reliability monitoring (Prometheus, Grafana), Container orchestration (Kubernetes). Experience: Senior SRE at XYZ Corp – • Designed and deployed IaC for 100+ instances, reducing provisioning time by 70%; • Implemented automated reliability dashboards; • Led incident post-mortems improving MTTR from 3h to 30m.",
+      "family": "technology"
     },
     "parse_s": 12.501446099951863
   },
@@ -363,7 +375,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Senior Mobile Developer with 3+ years of experience building cross\u2011platform Flutter apps, skilled in Dart, REST API integration, and state management, and a proven record of publishing to both Google Play and Apple App Store.\nSkills: Flutter, Dart, REST APIs, BLoC/Provider/Riverpod, Git, Firebase, CI/CD.\nExperience: XYZ Corp \u2013 Lead Mobile Engineer (Jan 2022 \u2013 Present) \u2013 Developed end\u2011to\u2011end Flutter features; integrated offline data sync with REST APIs; managed continuous deployment pipeline and app store releases."
+      "hyde_text": "Senior Mobile Developer with 3+ years of experience building cross‑platform Flutter apps, skilled in Dart, REST API integration, and state management, and a proven record of publishing to both Google Play and Apple App Store.\nSkills: Flutter, Dart, REST APIs, BLoC/Provider/Riverpod, Git, Firebase, CI/CD.\nExperience: XYZ Corp – Lead Mobile Engineer (Jan 2022 – Present) – Developed end‑to‑end Flutter features; integrated offline data sync with REST APIs; managed continuous deployment pipeline and app store releases.",
+      "family": "technology"
     },
     "parse_s": 13.498685699887574
   },
@@ -392,7 +405,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned Mobile App Developer with 3+ years building cross\u2011platform apps using Flutter and Dart, delivering high\u2011quality releases to Apple and Google stores. Skills: Flutter, Dart, HTTP integration, reactive state management, Git, CI/CD, iOS & Android releases. Experience: Lead Mobile Developer at XYZ Corp (2021\u2011Present) \u2013 \u2022 Built and shipped a consumer app for iOS and Android using Flutter \u2022 Integrated RESTful APIs and managed state with Riverpod \u2022 Automated App Store and Google Play deployments via Fastlane."
+      "hyde_text": "Seasoned Mobile App Developer with 3+ years building cross‑platform apps using Flutter and Dart, delivering high‑quality releases to Apple and Google stores. Skills: Flutter, Dart, HTTP integration, reactive state management, Git, CI/CD, iOS & Android releases. Experience: Lead Mobile Developer at XYZ Corp (2021‑Present) – • Built and shipped a consumer app for iOS and Android using Flutter • Integrated RESTful APIs and managed state with Riverpod • Automated App Store and Google Play deployments via Fastlane.",
+      "family": "technology"
     },
     "parse_s": 9.937535400036722
   },
@@ -417,7 +431,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned mobile app engineer with 3+ years delivering high-performance iOS/Android apps, adept at UI optimization and offline data strategies.\n\nSkills: iOS/Android, Swift/Kotlin, UI performance, offline caching, App Store/Play Store release, cross-functional collaboration.\n\nExperience: Senior Mobile Developer at XYZ Corp (2021-2023): \u2022 Led end-to-end delivery of 5 major app releases, reducing crash rate by 30%; \u2022 Implemented offline data sync using Realm, improving user retention by 15%; \u2022 Managed release pipeline, coordinating with designers and backend teams."
+      "hyde_text": "Seasoned mobile app engineer with 3+ years delivering high-performance iOS/Android apps, adept at UI optimization and offline data strategies.\n\nSkills: iOS/Android, Swift/Kotlin, UI performance, offline caching, App Store/Play Store release, cross-functional collaboration.\n\nExperience: Senior Mobile Developer at XYZ Corp (2021-2023): • Led end-to-end delivery of 5 major app releases, reducing crash rate by 30%; • Implemented offline data sync using Realm, improving user retention by 15%; • Managed release pipeline, coordinating with designers and backend teams.",
+      "family": "technology"
     },
     "parse_s": 10.248951300047338
   },
@@ -445,7 +460,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Automation Engineer with 3+ years experience delivering scalable UI and API tests for complex web applications.\nSkills: Selenium, Cypress, Python, pytest, API testing, CI/CD (Jenkins, GitHub Actions).\nSenior Test Automation Engineer at Tech Solutions, 2021-2023:\n- Developed reusable Selenium framework increasing test coverage by 30%;\n- Implemented CI pipeline with Jenkins integrating automated tests;\n- Collaborated with developers to refactor code for testability."
+      "hyde_text": "Automation Engineer with 3+ years experience delivering scalable UI and API tests for complex web applications.\nSkills: Selenium, Cypress, Python, pytest, API testing, CI/CD (Jenkins, GitHub Actions).\nSenior Test Automation Engineer at Tech Solutions, 2021-2023:\n- Developed reusable Selenium framework increasing test coverage by 30%;\n- Implemented CI pipeline with Jenkins integrating automated tests;\n- Collaborated with developers to refactor code for testability.",
+      "family": "technology"
     },
     "parse_s": 10.530100000090897
   },
@@ -472,7 +488,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned Test Automation Engineer with 3+ years building end\u2011to\u2011end browser tests, Python harnesses, and CI integration.\nSkills: WebDriver, JavaScript Testing Framework (e.g., Cypress, Playwright), Python, CI/CD, HTTP Service Testing.\nSenior Automation Engineer, XYZ Corp (2022-2024)\n- Designed and executed 150+ end\u2011to\u2011end browser tests using WebDriver and Cypress.\n- Built a Python\u2011based test harness, integrated into Jenkins for nightly regression runs.\n- Analyzed failures, reduced flaky tests by 35%, and maintained test reliability."
+      "hyde_text": "Seasoned Test Automation Engineer with 3+ years building end‑to‑end browser tests, Python harnesses, and CI integration.\nSkills: WebDriver, JavaScript Testing Framework (e.g., Cypress, Playwright), Python, CI/CD, HTTP Service Testing.\nSenior Automation Engineer, XYZ Corp (2022-2024)\n- Designed and executed 150+ end‑to‑end browser tests using WebDriver and Cypress.\n- Built a Python‑based test harness, integrated into Jenkins for nightly regression runs.\n- Analyzed failures, reduced flaky tests by 35%, and maintained test reliability.",
+      "family": "technology"
     },
     "parse_s": 4.193921800004318
   },
@@ -492,7 +509,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned Automation Engineer with 3+ years of experience scaling automated test suites for weekly releases. Skills: Test automation, continuous integration, scripting (Python/Bash), flaky test mitigation, collaboration with devs. Experience: Automation Lead at XYZ Corp \u2013 led migration of 200+ manual smoke tests to CI, reduced test run time by 60%, implemented monitoring to flag flaky tests.\n- Migrated 200+ manual smoke tests to CI pipeline, cutting deployment validation time by 60%\n- Developed flaky test detection and auto-remediation framework, raising overall test reliability by 95%\n- Collaborated with devs to embed quality gates in PR reviews, ensuring early detection of regressions"
+      "hyde_text": "Seasoned Automation Engineer with 3+ years of experience scaling automated test suites for weekly releases. Skills: Test automation, continuous integration, scripting (Python/Bash), flaky test mitigation, collaboration with devs. Experience: Automation Lead at XYZ Corp – led migration of 200+ manual smoke tests to CI, reduced test run time by 60%, implemented monitoring to flag flaky tests.\n- Migrated 200+ manual smoke tests to CI pipeline, cutting deployment validation time by 60%\n- Developed flaky test detection and auto-remediation framework, raising overall test reliability by 95%\n- Collaborated with devs to embed quality gates in PR reviews, ensuring early detection of regressions",
+      "family": "technology"
     },
     "parse_s": 14.694482000079006
   },
@@ -520,7 +538,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned cybersecurity analyst with 3+ years of experience in threat detection, vulnerability assessment, and incident response. Skills: Network security, SIEM, penetration testing, incident response, Splunk, Burp Suite, Python.\nSenior Security Analyst at XYZ Corp (2022\u20112024): \u2022 Led SIEM monitoring and incident response, reducing MTTR by 30%; \u2022 Conducted weekly penetration tests and vulnerability assessments on enterprise networks; \u2022 Developed custom detection rules in Splunk to capture novel threats."
+      "hyde_text": "Seasoned cybersecurity analyst with 3+ years of experience in threat detection, vulnerability assessment, and incident response. Skills: Network security, SIEM, penetration testing, incident response, Splunk, Burp Suite, Python.\nSenior Security Analyst at XYZ Corp (2022‑2024): • Led SIEM monitoring and incident response, reducing MTTR by 30%; • Conducted weekly penetration tests and vulnerability assessments on enterprise networks; • Developed custom detection rules in Splunk to capture novel threats.",
+      "family": "technology"
     },
     "parse_s": 16.646251700120047
   },
@@ -549,7 +568,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned cybersecurity professional with 3+ years of incident response, log analysis, and network hardening experience. Skills: Security Event Correlation, Incident Response, Network Hardening, Attack Simulation, Python Scripting, Log Analytics. Experience: Senior Security Analyst, XYZ Corp (2021-2023) - Led containment of 25+ incidents, reducing average resolution time by 40%. - Implemented perimeter hardening measures, decreasing external vulnerability surface by 35%. - Conducted authorised attack simulations, identifying 15 critical weaknesses and remediation paths."
+      "hyde_text": "Seasoned cybersecurity professional with 3+ years of incident response, log analysis, and network hardening experience. Skills: Security Event Correlation, Incident Response, Network Hardening, Attack Simulation, Python Scripting, Log Analytics. Experience: Senior Security Analyst, XYZ Corp (2021-2023) - Led containment of 25+ incidents, reducing average resolution time by 40%. - Implemented perimeter hardening measures, decreasing external vulnerability surface by 35%. - Conducted authorised attack simulations, identifying 15 critical weaknesses and remediation paths.",
+      "family": "technology"
     },
     "parse_s": 9.46841729991138
   },
@@ -567,7 +587,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned Security Analyst with 3 years of incident response and threat hunting expertise. Skills: threat hunting, incident response, log analysis, attacker mindset, rapid decision-making. Experience: CyberSec Solutions, Incident Response Team \u2013 Spearheaded detection of 10+ intrusion attempts; reduced mean time to containment by 30%; conducted simulated attacker drills to uncover 5 critical system vulnerabilities."
+      "hyde_text": "Seasoned Security Analyst with 3 years of incident response and threat hunting expertise. Skills: threat hunting, incident response, log analysis, attacker mindset, rapid decision-making. Experience: CyberSec Solutions, Incident Response Team – Spearheaded detection of 10+ intrusion attempts; reduced mean time to containment by 30%; conducted simulated attacker drills to uncover 5 critical system vulnerabilities.",
+      "family": "technology"
     },
     "parse_s": 16.439220699947327
   },
@@ -601,7 +622,8 @@
         2024,
         2025
       ],
-      "hyde_text": "Seasoned Associate Product Manager with 2+ years of B2B SaaS product ownership, adept at discovery, roadmap, and metrics.\n\nSkills: Product discovery \u2022 User stories \u2022 Roadmapping \u2022 Agile (Jira) \u2022 SQL \u2022 A/B testing \u2022 Figma\n\nJob Experience:\n\u2022 Associate Product Manager at XYZ Corp (2023\u20112025)\n  \u2013 Conducted customer interviews to uncover unmet needs\n  \u2013 Prioritized backlog and delivered 4 releases\n  \u2013 Analyzed metrics to drive feature adoption"
+      "hyde_text": "Seasoned Associate Product Manager with 2+ years of B2B SaaS product ownership, adept at discovery, roadmap, and metrics.\n\nSkills: Product discovery • User stories • Roadmapping • Agile (Jira) • SQL • A/B testing • Figma\n\nJob Experience:\n• Associate Product Manager at XYZ Corp (2023‑2025)\n  – Conducted customer interviews to uncover unmet needs\n  – Prioritized backlog and delivered 4 releases\n  – Analyzed metrics to drive feature adoption",
+      "family": "product_project"
     },
     "parse_s": 14.35476929997094
   },
@@ -635,7 +657,8 @@
         2024,
         2025
       ],
-      "hyde_text": "Seasoned product manager with a proven track record in customer discovery, user-centric requirement writing, and iterative release planning for subscription software. Skills: Customer Discovery, User Story Writing, Release Planning, Iterative Delivery, Issue Tracking, Product Analysis. Senior Product Analyst at XYZ Corp (2021-2023): \u2022 Conducted customer interviews to uncover pain points. \u2022 Translated findings into clear user stories with acceptance criteria. \u2022 Prioritized backlog with engineering team, driving two-month release cycle."
+      "hyde_text": "Seasoned product manager with a proven track record in customer discovery, user-centric requirement writing, and iterative release planning for subscription software. Skills: Customer Discovery, User Story Writing, Release Planning, Iterative Delivery, Issue Tracking, Product Analysis. Senior Product Analyst at XYZ Corp (2021-2023): • Conducted customer interviews to uncover pain points. • Translated findings into clear user stories with acceptance criteria. • Prioritized backlog with engineering team, driving two-month release cycle.",
+      "family": "product_project"
     },
     "parse_s": 5.092358499998227
   },
@@ -664,7 +687,8 @@
         2024,
         2025
       ],
-      "hyde_text": "Results\u2011driven Product Manager with 1+ year of experience bridging design, analytics, and marketing to deliver customer\u2011focused solutions. Skills: product strategy, stakeholder management, prioritization, cross\u2011functional leadership, customer insight. Product Coordinator at XYZ Corp \u2013 led market research, prioritized feature backlog, and coordinated agile teams: \u2022 Conducted user interviews to uncover unmet needs; \u2022 Managed product roadmap and prioritized features; \u2022 Facilitated cross\u2011team ceremonies between design, engineering, and marketing."
+      "hyde_text": "Results‑driven Product Manager with 1+ year of experience bridging design, analytics, and marketing to deliver customer‑focused solutions. Skills: product strategy, stakeholder management, prioritization, cross‑functional leadership, customer insight. Product Coordinator at XYZ Corp – led market research, prioritized feature backlog, and coordinated agile teams: • Conducted user interviews to uncover unmet needs; • Managed product roadmap and prioritized features; • Facilitated cross‑team ceremonies between design, engineering, and marketing.",
+      "family": "product_project"
     },
     "parse_s": 13.405323600163683
   },
@@ -695,7 +719,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "A seasoned Scrum Master with 5+ years in agile delivery, adept at facilitating ceremonies, managing Jira workflows, and improving team velocity. Skills: Scrum, Jira, sprint planning, agile coaching, facilitation, SAFe, Kanban, Confluence, CSM. Experience: Scrum Master, XYZ Corp, 2018-2023 \u2013 Led 3 cross-functional teams, facilitated sprint ceremonies, optimized backlog grooming, and improved cycle time by 25%."
+      "hyde_text": "A seasoned Scrum Master with 5+ years in agile delivery, adept at facilitating ceremonies, managing Jira workflows, and improving team velocity. Skills: Scrum, Jira, sprint planning, agile coaching, facilitation, SAFe, Kanban, Confluence, CSM. Experience: Scrum Master, XYZ Corp, 2018-2023 – Led 3 cross-functional teams, facilitated sprint ceremonies, optimized backlog grooming, and improved cycle time by 25%.",
+      "family": "product_project"
     },
     "parse_s": 10.070455399807543
   },
@@ -724,7 +749,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Accomplished Agile Coach with 4+ years of facilitating Scrum teams across multiple product lines. Skills: Scrum, Kanban, Jira, Retrospective facilitation, Stakeholder management, Coaching. Experience: Senior Scrum Master, ABC Tech, 2020\u20112023 \u2013 Spearheaded agile ceremonies, monitored metrics, removed blockers to reduce cycle time by 25%."
+      "hyde_text": "Accomplished Agile Coach with 4+ years of facilitating Scrum teams across multiple product lines. Skills: Scrum, Kanban, Jira, Retrospective facilitation, Stakeholder management, Coaching. Experience: Senior Scrum Master, ABC Tech, 2020‑2023 – Spearheaded agile ceremonies, monitored metrics, removed blockers to reduce cycle time by 25%.",
+      "family": "product_project"
     },
     "parse_s": 15.660054200096056
   },
@@ -739,7 +765,7 @@
       ],
       "preferred_skills": [],
       "responsibilities": [
-        "Facilitate honest communication among cross\u2011functional teams",
+        "Facilitate honest communication among cross‑functional teams",
         "Help teams shape their way of working",
         "Identify and address bottlenecks",
         "Empower teams to become more independent"
@@ -747,7 +773,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Accomplished Agile Coach with 5+ years transforming cross\u2011functional teams. Skills: Coaching, Facilitation, Process Improvement, Stakeholder Engagement. Experience: Agile Coach, XYZ Corp (2018\u2011Present): \u2022 Spearheaded workshops that increased sprint velocity by 30%. \u2022 Diagnosed bottlenecks and implemented streamlined workflows. \u2022 Empowered teams to self\u2011organize, reducing dependency on senior staff."
+      "hyde_text": "Accomplished Agile Coach with 5+ years transforming cross‑functional teams. Skills: Coaching, Facilitation, Process Improvement, Stakeholder Engagement. Experience: Agile Coach, XYZ Corp (2018‑Present): • Spearheaded workshops that increased sprint velocity by 30%. • Diagnosed bottlenecks and implemented streamlined workflows. • Empowered teams to self‑organize, reducing dependency on senior staff.",
+      "family": "product_project"
     },
     "parse_s": 7.874780000187457
   },
@@ -776,7 +803,8 @@
       "min_years_experience": 6.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Dynamic operations leader with 6+ years of experience driving supply chain excellence and cost reductions. Skills: Process optimisation, vendor management, budgeting, team leadership, Lean Six Sigma, SAP/ERP, KPI management. Experience: Operations Manager at XYZ Corp \u2013 led a 30+ member team to streamline inventory processes, cut cycle time by 25%, and negotiated multi\u2011year vendor contracts saving $2M annually."
+      "hyde_text": "Dynamic operations leader with 6+ years of experience driving supply chain excellence and cost reductions. Skills: Process optimisation, vendor management, budgeting, team leadership, Lean Six Sigma, SAP/ERP, KPI management. Experience: Operations Manager at XYZ Corp – led a 30+ member team to streamline inventory processes, cut cycle time by 25%, and negotiated multi‑year vendor contracts saving $2M annually.",
+      "family": "operations_supply_chain"
     },
     "parse_s": 15.710654100170359
   },
@@ -805,7 +833,8 @@
       "min_years_experience": 6.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Dynamic distribution network leader with 7+ years of procurement, inventory, and supplier negotiation experience, leading cross\u2011functional teams and driving cost efficiencies. Skills: end\u2011to\u2011end workflow streamlining, procurement & inventory planning, supplier contract negotiation, budget management, people leadership, continuous improvement, ERP systems. Experience: Distribution Operations Manager at XYZ Corp (2019\u2013Present) \u2013 \u2022 Reduced lead times by 15% through process redesign; \u2022 Negotiated supplier contracts saving $2M annually; \u2022 Managed a 35\u2011member team and $50M budget."
+      "hyde_text": "Dynamic distribution network leader with 7+ years of procurement, inventory, and supplier negotiation experience, leading cross‑functional teams and driving cost efficiencies. Skills: end‑to‑end workflow streamlining, procurement & inventory planning, supplier contract negotiation, budget management, people leadership, continuous improvement, ERP systems. Experience: Distribution Operations Manager at XYZ Corp (2019–Present) – • Reduced lead times by 15% through process redesign; • Negotiated supplier contracts saving $2M annually; • Managed a 35‑member team and $50M budget.",
+      "family": "operations_supply_chain"
     },
     "parse_s": 6.309232900151983
   },
@@ -833,7 +862,8 @@
       "min_years_experience": 6.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned Operations Manager with 8+ years driving scalable process improvements and cost reductions in fast\u2011growing manufacturing environments.\nSkills: Operations Management, Team Leadership, Budgeting, Process Improvement, Supplier Management, Lean Six Sigma, Data\u2011Driven Decision Making.\nExperience: Operations Manager, XYZ Manufacturing \u2013 Lead a 50\u2011person team; reduced operating costs by 15% YoY through cross\u2011functional redesign; negotiated supplier contracts saving $1M annually; implemented KPI dashboard for continuous improvement."
+      "hyde_text": "Seasoned Operations Manager with 8+ years driving scalable process improvements and cost reductions in fast‑growing manufacturing environments.\nSkills: Operations Management, Team Leadership, Budgeting, Process Improvement, Supplier Management, Lean Six Sigma, Data‑Driven Decision Making.\nExperience: Operations Manager, XYZ Manufacturing – Lead a 50‑person team; reduced operating costs by 15% YoY through cross‑functional redesign; negotiated supplier contracts saving $1M annually; implemented KPI dashboard for continuous improvement.",
+      "family": "operations_supply_chain"
     },
     "parse_s": 14.30552910012193
   },
@@ -863,7 +893,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Dynamic Talent Acquisition Specialist with 3+ years of technical recruiting across engineering, data, and product domains. Skills: Technical recruiting, sourcing, Boolean search, ATS management, stakeholder collaboration, employer branding, LinkedIn Recruiter. Experience: Senior Talent Acquisition Partner, ABC Corp (2021\u2013Present) \u2022 Designed and executed sourcing strategies for software engineers, data scientists, and product managers, boosting qualified applicant pool by 30%. \u2022 Streamlined interview workflows, reducing time\u2011to\u2011fill by 20%. \u2022 Built a passive candidate pipeline of 500+ candidates through employer branding initiatives."
+      "hyde_text": "Dynamic Talent Acquisition Specialist with 3+ years of technical recruiting across engineering, data, and product domains. Skills: Technical recruiting, sourcing, Boolean search, ATS management, stakeholder collaboration, employer branding, LinkedIn Recruiter. Experience: Senior Talent Acquisition Partner, ABC Corp (2021–Present) • Designed and executed sourcing strategies for software engineers, data scientists, and product managers, boosting qualified applicant pool by 30%. • Streamlined interview workflows, reducing time‑to‑fill by 20%. • Built a passive candidate pipeline of 500+ candidates through employer branding initiatives.",
+      "family": "hr_recruiting"
     },
     "parse_s": 9.81390199996531
   },
@@ -891,7 +922,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Dynamic technical recruiter with 3+ years of experience sourcing engineering talent. Skills: Technical recruiting, passive candidate sourcing, ATS management, hiring manager consulting, enterprise HR platform, premium recruiter license. Senior Technical Recruiter, XYZ Solutions (2021-2026) \u2013 \u2022 Source and screen engineering roles using advanced search and professional networks. \u2022 Conduct first\u2011round technical interviews and assess cultural fit. \u2022 Drive end\u2011to\u2011end hiring process, ensuring a smooth candidate experience."
+      "hyde_text": "Dynamic technical recruiter with 3+ years of experience sourcing engineering talent. Skills: Technical recruiting, passive candidate sourcing, ATS management, hiring manager consulting, enterprise HR platform, premium recruiter license. Senior Technical Recruiter, XYZ Solutions (2021-2026) – • Source and screen engineering roles using advanced search and professional networks. • Conduct first‑round technical interviews and assess cultural fit. • Drive end‑to‑end hiring process, ensuring a smooth candidate experience.",
+      "family": "hr_recruiting"
     },
     "parse_s": 8.999617399880663
   },
@@ -911,7 +943,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Senior Technical Recruiter with 5 years of experience sourcing and hiring high-impact engineering talent. Skills: Talent sourcing, candidate assessment, technical recruiting, stakeholder management, communication. Job Experience: Senior Recruiter at XYZ Corp, 2019-2023. - Sourced and placed 120+ software engineers, improving time-to-hire by 30%. - Collaborated with engineering leads to define role requirements and build interview frameworks. - Implemented a candidate experience program that increased offer acceptance rate by 25%."
+      "hyde_text": "Senior Technical Recruiter with 5 years of experience sourcing and hiring high-impact engineering talent. Skills: Talent sourcing, candidate assessment, technical recruiting, stakeholder management, communication. Job Experience: Senior Recruiter at XYZ Corp, 2019-2023. - Sourced and placed 120+ software engineers, improving time-to-hire by 30%. - Collaborated with engineering leads to define role requirements and build interview frameworks. - Implemented a candidate experience program that increased offer acceptance rate by 25%.",
+      "family": "hr_recruiting"
     },
     "parse_s": 15.860404200153425
   },
@@ -941,7 +974,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned financial analyst with 2+ years of FP&A expertise, adept at building dynamic models and executing valuation analyses. Skills: Financial modeling, Excel, DCF, valuation, SQL, Power BI. Experience: Financial Analyst at XYZ Corp (2022-2024) \u2022 Developed comprehensive budget models reducing variance by 15% \u2022 Conducted DCF and comparable valuations for $200M acquisition opportunities \u2022 Generated SQL-driven dashboards informing senior leadership decisions."
+      "hyde_text": "Seasoned financial analyst with 2+ years of FP&A expertise, adept at building dynamic models and executing valuation analyses. Skills: Financial modeling, Excel, DCF, valuation, SQL, Power BI. Experience: Financial Analyst at XYZ Corp (2022-2024) • Developed comprehensive budget models reducing variance by 15% • Conducted DCF and comparable valuations for $200M acquisition opportunities • Generated SQL-driven dashboards informing senior leadership decisions.",
+      "family": "finance_accounting"
     },
     "parse_s": 17.007837899960577
   },
@@ -969,7 +1003,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Results-driven financial analyst with 2+ years of FP&A experience specializing in DCF valuation, spreadsheet modeling, and database analysis.\nSkills: Spreadsheet modeling, DCF analysis, Business valuation, SQL/database querying, Excel.\nExperience: Financial Analyst at XYZ Corp (2019\u20132021) \u2013 Built quarterly projections, performed DCF valuations, presented insights to senior executives."
+      "hyde_text": "Results-driven financial analyst with 2+ years of FP&A experience specializing in DCF valuation, spreadsheet modeling, and database analysis.\nSkills: Spreadsheet modeling, DCF analysis, Business valuation, SQL/database querying, Excel.\nExperience: Financial Analyst at XYZ Corp (2019–2021) – Built quarterly projections, performed DCF valuations, presented insights to senior executives.",
+      "family": "finance_accounting"
     },
     "parse_s": 8.23765160003677
   },
@@ -987,7 +1022,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Accomplished financial analyst with 3+ years of transforming business assumptions into actionable financial models and translating complex insights for executive leaders. Skills: Financial Modeling, Excel, Data Analysis, Presentation, Business Acumen. Experience: Senior Financial Analyst at XYZ Corp (2021\u20132024) \u2013 \u2022 Built dynamic P&L models to forecast ROI for new initiatives; \u2022 Conducted sensitivity analysis reducing variance by 15%; \u2022 Presented findings to non-financial stakeholders, driving investment decisions."
+      "hyde_text": "Accomplished financial analyst with 3+ years of transforming business assumptions into actionable financial models and translating complex insights for executive leaders. Skills: Financial Modeling, Excel, Data Analysis, Presentation, Business Acumen. Experience: Senior Financial Analyst at XYZ Corp (2021–2024) – • Built dynamic P&L models to forecast ROI for new initiatives; • Conducted sensitivity analysis reducing variance by 15%; • Presented findings to non-financial stakeholders, driving investment decisions.",
+      "family": "finance_accounting"
     },
     "parse_s": 13.638247899943963
   },
@@ -1016,7 +1052,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned Investment Banking Associate with 4 years experience in M&A and capital raising.\nSkills: M&A, pitchbook development, financial modeling, due diligence, valuation, LBO, Capital IQ, PowerPoint, CFA.\nExperience:\n- Investment Banking Associate, ABC Capital, 2021-2023\n  \u2022 Led pitchbook creation for multiple M&A transactions\n  \u2022 Built comprehensive LBO and valuation models\n  \u2022 Managed due diligence teams for deals exceeding $500M"
+      "hyde_text": "Seasoned Investment Banking Associate with 4 years experience in M&A and capital raising.\nSkills: M&A, pitchbook development, financial modeling, due diligence, valuation, LBO, Capital IQ, PowerPoint, CFA.\nExperience:\n- Investment Banking Associate, ABC Capital, 2021-2023\n  • Led pitchbook creation for multiple M&A transactions\n  • Built comprehensive LBO and valuation models\n  • Managed due diligence teams for deals exceeding $500M",
+      "family": "finance_accounting"
     },
     "parse_s": 11.802592599997297
   },
@@ -1044,7 +1081,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Seasoned M&A associate with 4+ years of transaction advisory experience, adept at leading financial investigations and building integrated models. Skills: M&A analysis, transaction modelling, client presentations, target-company investigation, leveraged buyout modelling, market data terminals. Experience: Senior M&A Analyst at Capital Partners (2019\u20112023) \u2013 \u2022 Conducted financial due diligence and built integrated three\u2011statement models for 5+ deals; \u2022 Delivered polished deck presentations to senior clients; \u2022 Trained junior analysts in modeling and analysis."
+      "hyde_text": "Seasoned M&A associate with 4+ years of transaction advisory experience, adept at leading financial investigations and building integrated models. Skills: M&A analysis, transaction modelling, client presentations, target-company investigation, leveraged buyout modelling, market data terminals. Experience: Senior M&A Analyst at Capital Partners (2019‑2023) – • Conducted financial due diligence and built integrated three‑statement models for 5+ deals; • Delivered polished deck presentations to senior clients; • Trained junior analysts in modeling and analysis.",
+      "family": "finance_accounting"
     },
     "parse_s": 11.945323100080714
   },
@@ -1069,7 +1107,8 @@
       "min_years_experience": 3.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Senior M&A Associate with 4+ years of experience executing cross-border deals, excelling in financial modeling, due diligence, and junior team mentorship. Skills: Financial Modeling, Due Diligence, Deal Execution, Team Leadership. Experience: Associate, Investment Banking, XYZ Corp (2019-2023) \u2022 Led financial modeling and valuation for 10+ M&A transactions. \u2022 Identified material risks and presented mitigation to buyers. \u2022 Mentored 3 analysts to meet tight deadlines."
+      "hyde_text": "Senior M&A Associate with 4+ years of experience executing cross-border deals, excelling in financial modeling, due diligence, and junior team mentorship. Skills: Financial Modeling, Due Diligence, Deal Execution, Team Leadership. Experience: Associate, Investment Banking, XYZ Corp (2019-2023) • Led financial modeling and valuation for 10+ M&A transactions. • Identified material risks and presented mitigation to buyers. • Mentored 3 analysts to meet tight deadlines.",
+      "family": "finance_accounting"
     },
     "parse_s": 10.228836599970236
   },
@@ -1098,7 +1137,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Digital Marketing Specialist with 3+ years experience driving ROI through SEO, SEM, and paid media. Skills: SEO, SEM, Google Ads, Meta Ads, GA4, A/B testing, SEMrush, HubSpot. Senior Digital Marketer at XYZ Corp (2021-2023): \u2022 Optimised Google Ads campaigns, boosting CTR by 15% while reducing CPL by 20%; \u2022 Launched SEO strategy that increased organic traffic by 40%; \u2022 Conducted A/B tests across landing pages, improving conversion rate by 10%."
+      "hyde_text": "Digital Marketing Specialist with 3+ years experience driving ROI through SEO, SEM, and paid media. Skills: SEO, SEM, Google Ads, Meta Ads, GA4, A/B testing, SEMrush, HubSpot. Senior Digital Marketer at XYZ Corp (2021-2023): • Optimised Google Ads campaigns, boosting CTR by 15% while reducing CPL by 20%; • Launched SEO strategy that increased organic traffic by 40%; • Conducted A/B tests across landing pages, improving conversion rate by 10%.",
+      "family": "marketing_comms"
     },
     "parse_s": 15.066822299966589
   },
@@ -1129,7 +1169,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Results-oriented Digital Marketing Specialist with 3+ years of driving customer acquisition through SEO, paid search, and paid social. Skills: SEO, Google Ads, Meta Ads, Analytics, Funnel Analysis, A/B Testing. Experience: Digital Marketing Specialist, XYZ Corp, 2020-2023 \u2014 \u2022 Increased organic traffic by 45% year-over-year; \u2022 Launched Google and Meta campaigns generating 30% higher ROAS; \u2022 Implemented analytics dashboards and ran controlled experiments to optimize spend."
+      "hyde_text": "Results-oriented Digital Marketing Specialist with 3+ years of driving customer acquisition through SEO, paid search, and paid social. Skills: SEO, Google Ads, Meta Ads, Analytics, Funnel Analysis, A/B Testing. Experience: Digital Marketing Specialist, XYZ Corp, 2020-2023 — • Increased organic traffic by 45% year-over-year; • Launched Google and Meta campaigns generating 30% higher ROAS; • Implemented analytics dashboards and ran controlled experiments to optimize spend.",
+      "family": "marketing_comms"
     },
     "parse_s": 24.16035840008408
   },
@@ -1154,7 +1195,8 @@
       "min_years_experience": 2.0,
       "education_requirement": null,
       "eligible_graduation_years": [],
-      "hyde_text": "Dynamic Growth Marketing Specialist with 3+ years of hands\u2011on digital campaign management, adept at optimizing budgets and driving ROI across paid media channels. skills: digital marketing, budget allocation, data analysis, A/B testing, paid media, Google Analytics, SEO, social media advertising. Experience: Growth Marketing Analyst at XYZ Corp (2021\u20132023): \u2022 Managed $500k digital marketing budget, increasing leads by 35%; \u2022 Designed and executed A/B tests, cutting acquisition cost per lead by 20%; \u2022 Analyzed performance data to reallocate spend, boosting ROI by 15%."
+      "hyde_text": "Dynamic Growth Marketing Specialist with 3+ years of hands‑on digital campaign management, adept at optimizing budgets and driving ROI across paid media channels. skills: digital marketing, budget allocation, data analysis, A/B testing, paid media, Google Analytics, SEO, social media advertising. Experience: Growth Marketing Analyst at XYZ Corp (2021–2023): • Managed $500k digital marketing budget, increasing leads by 35%; • Designed and executed A/B tests, cutting acquisition cost per lead by 20%; • Analyzed performance data to reallocate spend, boosting ROI by 15%.",
+      "family": "marketing_comms"
     },
     "parse_s": 14.612044699955732
   },
@@ -1187,7 +1229,8 @@
         2024,
         2025
       ],
-      "hyde_text": "Strategic analyst with 2+ years in market research and competitive analysis. Skills: Power BI, Tableau, SQL, Excel, PowerPoint storytelling. Experience: Market Strategy Analyst at XYZ Corp, 2022-2024 \u2013 led market sizing studies, built dashboards, advised senior leadership."
+      "hyde_text": "Strategic analyst with 2+ years in market research and competitive analysis. Skills: Power BI, Tableau, SQL, Excel, PowerPoint storytelling. Experience: Market Strategy Analyst at XYZ Corp, 2022-2024 – led market sizing studies, built dashboards, advised senior leadership.",
+      "family": "strategy_consulting"
     },
     "parse_s": 11.897094500018284
   },
@@ -1219,7 +1262,8 @@
         2024,
         2025
       ],
-      "hyde_text": "Dynamic Market Research Analyst with 3+ years of consulting experience, proficient in market sizing, industry intelligence, competitor benchmarking, BI dashboards, and spreadsheets.\n\nSkills: Market sizing, Industry intelligence, Competitor benchmarking, BI dashboards, Spreadsheets, Database querying.\n\nSenior Analyst, ABC Consulting (2020\u20112023)\n- Conducted market sizing for a global consumer goods client, generating $500M revenue forecast.\n- Designed competitor benchmarking model using Tableau and SQL.\n- Developed interactive Power BI dashboards that reduced reporting time by 40%."
+      "hyde_text": "Dynamic Market Research Analyst with 3+ years of consulting experience, proficient in market sizing, industry intelligence, competitor benchmarking, BI dashboards, and spreadsheets.\n\nSkills: Market sizing, Industry intelligence, Competitor benchmarking, BI dashboards, Spreadsheets, Database querying.\n\nSenior Analyst, ABC Consulting (2020‑2023)\n- Conducted market sizing for a global consumer goods client, generating $500M revenue forecast.\n- Designed competitor benchmarking model using Tableau and SQL.\n- Developed interactive Power BI dashboards that reduced reporting time by 40%.",
+      "family": "strategy_consulting"
     },
     "parse_s": 12.156372100114822
   },
@@ -1237,7 +1281,7 @@
       "responsibilities": [
         "Analyze complex business questions and uncover insights",
         "Compile evidence and build data-driven recommendations",
-        "Present findings in a clear, executive\u2011level narrative"
+        "Present findings in a clear, executive‑level narrative"
       ],
       "min_years_experience": 1.0,
       "education_requirement": null,
@@ -1247,7 +1291,8 @@
         2024,
         2025
       ],
-      "hyde_text": "Strategic analyst with 1+ year of consulting experience, skilled in data analysis, storytelling, and actionable recommendations. Skills: data analysis, Excel, PowerPoint, research methodology, communication. Experience: Senior Analyst at XYZ Consulting (2023\u2011present) \u2013 led market entry analysis, produced evidence\u2011based recommendation, presented to senior leadership."
+      "hyde_text": "Strategic analyst with 1+ year of consulting experience, skilled in data analysis, storytelling, and actionable recommendations. Skills: data analysis, Excel, PowerPoint, research methodology, communication. Experience: Senior Analyst at XYZ Consulting (2023‑present) – led market entry analysis, produced evidence‑based recommendation, presented to senior leadership.",
+      "family": "strategy_consulting"
     },
     "parse_s": 14.636375400004908
   }
