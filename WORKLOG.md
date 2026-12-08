@@ -2,6 +2,41 @@
 
 ---
 
+## 2026-12-08 — Khushi — Domain Bucketing Complete (Steps 1–7)
+**Phase:** Post-Phase 8 Backlog #1 (Domain Bucketing), built in 8 steps on branch `domain-bucketing`
+**Files touched:** `src/config.py`, `src/families.py`, `src/schemas/resume.py`, `src/schemas/job.py`, `src/db/models.py`, `src/db/store.py`, `migrations/versions/`, `src/agents/llm_client.py`, `src/agents/backoff.py`, `src/agents/family_labeler.py`, `src/agents/jd_parser.py`, `src/ingestion/pipeline.py`, `src/scoring/eligibility.py`, `src/retrieval/pipeline.py`, `scripts/backfill_work_families.py`, `eval/enrich_jd_families.py`, `eval/review_gate_changes.py`, `eval/score_family_labeler.py`, `eval/data/parsed_jds.json`, `tests/data/family_gold.json`, `tests/test_families.py`, `tests/test_schema_families.py`, `tests/test_model_families.py`, `tests/test_llm_client_temperature.py`, `tests/test_backoff.py`, `tests/test_family_labeler.py`, `tests/test_gold_set.py`, `tests/test_score_family_labeler.py`, `tests/test_eligibility_families.py`, `tests/test_scoring.py`
+
+**Done:**
+- Implemented 16 functional family keys (`15` families + `"other"`), cleaner (`src/families.py`), Pydantic schema validators, nullable JSON `families` column + Alembic migration, `backoff.py` + Groq `family_labeler.py` (`68/69` on `family_gold.json`, `RESULT: PASS`), and ingestion/JD-parser wiring.
+- Updated `src/scoring/eligibility.py` (`sure + unsure >= min_years`, where `None`, `[]`, and `["other"]` count as unsure) and moved `filter_eligible` before Cross-Encoder `rerank()` in `src/retrieval/pipeline.py` with `search funnel` INFO logging.
+- Backfilled benchmark company (`90` resumes / `110` jobs: `105` one family, `5` two families, `0` failed, `0` other) and Dev company `Test Co` (`7` resumes with work experiences / `8` jobs labeled; remaining `10` resumes have `0` `work_experiences` rows).
+- Audited `1,674` Pass $\to$ Reject gate flips (`1,665` grade-0; `9` grade 1–2 across `cand_44`, `cand_88`, `cand_60`; `0` grade-3).
+- Benchmark runs saved in `%TEMP%\hireview_runs\`:
+  - `00_baseline.txt`: `recall@20 0.962 | mrr 0.888 | ndcg@10 0.880 | p95 9.295s`
+  - `06b_after_move.txt`: `recall@20 0.972 | mrr 0.888 | ndcg@10 0.876 | p95 7.709s`
+  - `06c_after_labels.txt`: `recall@20 0.952 | mrr 0.888 | ndcg@10 0.868 (hard 0.761) | cov@10 0.466 | empty 0.000 | p95 6.924s`
+- Tests: **158 passed, 1 skipped** (`54` baseline + `104` new tests).
+
+**Next:** Merge `domain-bucketing` into `main` (and run `alembic upgrade head` on Production DB before deploying).
+
+---
+
+## 2026-12-04 — Khushi — Domain Bucketing Step 0 (Baseline)
+**Phase:** Post-Phase 8 Backlog #1 (Domain Bucketing), on branch `domain-bucketing`
+
+**Done:**
+- Separated Dev/Test/Benchmark Supabase DB (`.env`) from clean Production DB; verified Postgres 17.11, Groq, and `bge-small-en-v1.5` (`384` dims) via `scripts/verify_setup.py`
+- Confirmed `Test Co` (`17` resumes) and `hireview-eval-benchmark` (`90` resumes matching `eval/data/cand_id_map.json`) exist in dev DB
+- Confirmed environment: Pydantic `2.13.5`, SQLAlchemy `2.0.52`, `alembic.ini` present, `eval/data/parsed_jds.json` tracked by git
+- Baseline test suite (`uv run pytest -q`): **54 passed, 1 skipped** (`N = 54`)
+- Baseline evaluation (`uv run python -m eval.run_eval`, saved to `%TEMP%\hireview_runs\00_baseline.txt`):
+  - `recall@20`: **0.962** | `mrr`: **0.888** | `ndcg@10`: **0.880** (`easy 0.976, medium 0.928, hard 0.735`)
+  - `skill_coverage_at_10`: `0.371` (`0.815` of `0.456` ceiling) | `empty_rate`: `0.000` | `p95_latency_s`: `9.295s`
+
+**Next:** Step 1 (`src/config.py`, `src/families.py`, `tests/test_families.py`).
+
+---
+
 ## 2026-10-15 — Yuvraj (with Claude) — frontend polish + three backend fixes
 **Phase:** 6 — frontend, plus the "deliberately not done" items from 2026-10-10 that needed no decisions
 
