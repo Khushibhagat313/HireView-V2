@@ -80,7 +80,15 @@ def best_resume_per_candidate(results: list[dict]) -> list[dict]:
 def _score_pool(company_id: str, jd_text: str, job_posting_id: str = None) -> list[dict]:
     jd = parse_jd(jd_text)
     queries = build_queries(jd)
-    resume_ids = list(search_candidates(company_id, queries, job_posting_id=job_posting_id))
+    resume_ids = list(
+        search_candidates(
+            company_id,
+            queries,
+            job_posting_id=job_posting_id,
+            min_years=jd.min_years_experience,
+            eligible_graduation_years=jd.eligible_graduation_years,
+        )
+    )
     if not resume_ids:
         return []
 
@@ -152,3 +160,5 @@ def _score_pool(company_id: str, jd_text: str, job_posting_id: str = None) -> li
 
     results = blend_rerank_scores(results, rerank_scores, RERANK_BLEND_WEIGHT)
     return best_resume_per_candidate(results)
+
+

@@ -1,5 +1,5 @@
 from contextlib import contextmanager
-from sqlalchemy import func
+from sqlalchemy import func, or_
 from src.db.session import get_session
 from src.db.models import Company, Candidate, Resume, ResumeEmbedding, Certification, ResumeLink, JobPosting, Application, WorkExperience
 
@@ -131,7 +131,15 @@ def add_resume_link(company_id: str, resume_id: str, link_type: str, url: str, l
         session.refresh(link)
         return link        
 
-def search_by_vector(company_id: str, vector: list[float], field_type: str, k: int, job_posting_id: str = None) -> list[tuple]:
+def search_by_vector(
+    company_id: str,
+    vector: list[float],
+    field_type: str,
+    k: int,
+    job_posting_id: str = None,
+    min_years: float | None = None,
+    eligible_graduation_years: list[int] | None = None,
+) -> list[tuple]:
     with get_session_ctx() as session:
         distance = ResumeEmbedding.embedding.cosine_distance(vector)
         query = session.query(ResumeEmbedding, distance.label("distance")).filter(
@@ -142,6 +150,14 @@ def search_by_vector(company_id: str, vector: list[float], field_type: str, k: i
             query = query.join(Application, Application.resume_id == ResumeEmbedding.resume_id).filter(
                 Application.job_posting_id == job_posting_id
             )
+        if min_years or eligible_graduation_years:
+            query = query.join(Resume, Resume.id == ResumeEmbedding.resume_id)
+            if min_years:
+                query = query.filter(
+                    or_(Resume.years_experience.is_(None), Resume.years_experience >= min_years - 1e-6)
+                )
+            if eligible_graduation_years:
+                query = query.filter(Resume.graduation_year.in_(eligible_graduation_years))
         results = query.order_by(distance).limit(k).all()
         return [(row[0], row[1]) for row in results]
 

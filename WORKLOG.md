@@ -2,6 +2,25 @@
 
 ---
 
+## 2026-12-08 — Khushi — SQL Pre-Filtering in Vector Retrieval
+**Phase:** Post-Domain-Bucketing Retrieval Optimization, on branch `sql-prefilter`
+**Files touched:** `src/db/store.py`, `src/retrieval/searcher.py`, `src/retrieval/pipeline.py`, `tests/test_db.py`
+
+**Done:**
+- Added SQL pre-filtering in `search_by_vector` (`src/db/store.py`) joining `Resume` before `.order_by(distance).limit(k)`:
+  - When `min_years` is truthy (`> 0`), filters `or_(Resume.years_experience.is_(None), Resume.years_experience >= min_years - 1e-6)` so missing `years_experience` safely falls through to Python's gate while ineligible tenure never consumes `top k` slots.
+  - When `eligible_graduation_years` is non-empty, filters `Resume.graduation_year.in_(eligible_graduation_years)` (matching Python's `not in` rule, excluding `NULL` and non-matching batches).
+- Forwarded `jd.min_years_experience` and `jd.eligible_graduation_years` through `search_candidates` (`src/retrieval/searcher.py`) from `_score_pool` (`src/retrieval/pipeline.py`).
+- Added 3 DB integration tests in `tests/test_db.py` covering `min_years` slot preservation (`k=1`), `graduation_year` + `NULL` `years_experience` safety, and `1e-6` epsilon / empty-filter no-op.
+- Tests (`uv run pytest -q`): **168 passed, 1 skipped** (`165` post-merge + `3` new tests).
+- Benchmark (`uv run python -m eval.run_eval`):
+  - `all 45`: `recall@20 0.952` (unchanged) | `mrr 0.899` (`0.888 -> 0.899`) | `ndcg@10 0.873` (`0.868 -> 0.873`) | `cov@10 0.466` (`1.023` of ceiling) | `empty 0.000` | `p95 7.167s`
+  - `medium 15`: `mrr 0.933 -> 0.967`, `ndcg@10 0.871 -> 0.885`.
+
+**Next:** Merge `sql-prefilter` into `main`, then run full End-to-End Holdout Evaluation with real PDFs through the running UI/API and the Phase 10 name-swap bias check.
+
+---
+
 ## 2026-12-08 — Khushi — Domain Bucketing Complete (Steps 1–7)
 **Phase:** Post-Phase 8 Backlog #1 (Domain Bucketing), built in 8 steps on branch `domain-bucketing`
 **Files touched:** `src/config.py`, `src/families.py`, `src/schemas/resume.py`, `src/schemas/job.py`, `src/db/models.py`, `src/db/store.py`, `migrations/versions/`, `src/agents/llm_client.py`, `src/agents/backoff.py`, `src/agents/family_labeler.py`, `src/agents/jd_parser.py`, `src/ingestion/pipeline.py`, `src/scoring/eligibility.py`, `src/retrieval/pipeline.py`, `scripts/backfill_work_families.py`, `eval/enrich_jd_families.py`, `eval/review_gate_changes.py`, `eval/score_family_labeler.py`, `eval/data/parsed_jds.json`, `tests/data/family_gold.json`, `tests/test_families.py`, `tests/test_schema_families.py`, `tests/test_model_families.py`, `tests/test_llm_client_temperature.py`, `tests/test_backoff.py`, `tests/test_family_labeler.py`, `tests/test_gold_set.py`, `tests/test_score_family_labeler.py`, `tests/test_eligibility_families.py`, `tests/test_scoring.py`

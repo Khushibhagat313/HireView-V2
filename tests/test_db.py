@@ -7,6 +7,7 @@ from src.db.store import (
     get_resume,
     get_resume_embeddings,
     save_ingested_resume,
+    search_by_vector,
 )
 
 
@@ -72,3 +73,45 @@ def test_reupload_matches_email_regardless_of_case(make_company):
 
     assert get_resume(company.id, first).candidate_id == get_resume(company.id, second).candidate_id
 
+def test_search_by_vector_prefilters_min_years_before_limit(make_company):
+    company = make_company("SQL Filter Years Co")
+    cand = add_candidate(company.id, "Cand", "cand@example.com")
+    junior = add_resume(company.id, cand.id, {"source": "upload", "years_experience": 1.0})
+    senior = add_resume(company.id, cand.id, {"source": "upload", "years_experience": 5.0})
+
+    close_vec = [1.0] + [0.0] * 383
+    far_vec = [0.0, 1.0] + [0.0] * 382
+    add_resume_embedding(company.id, junior.id, "skills", close_vec)
+    add_resume_embedding(company.id, senior.id, "skills", far_vec)
+
+    unfiltered = search_by_vector(company.id, close_vec, "skills", k=1)
+    assert unfiltered[0][0].resume_id == junior.id
+
+    filtered = search_by_vector(company.id, close_vec, "skills", k=1, min_years=3.0)
+    assert [row[0].resume_id for row in filtered] == [senior.id]
+
+
+def test_search_by_vector_prefilters_grad_year_and_keeps_null_years(make_company):
+    company = make_company("SQL Filter Grad Co")
+    cand = add_candidate(company.id, "Cand", "grad@example.com")
+    keep = add_resume(company.id, cand.id, {"source": "upload", "years_experience": None, "graduation_year": 2026})
+    wrong_grad = add_resume(company.id, cand.id, {"source": "upload", "years_experience": 5.0, "graduation_year": 2023})
+    no_grad = add_resume(company.id, cand.id, {"source": "upload", "years_experience": 5.0, "graduation_year": None})
+
+    vec = [1.0] + [0.0] * 383
+    for r in (keep, wrong_grad, no_grad):
+        add_resume_embedding(company.id, r.id, "skills", vec)
+
+    results = search_by_vector(company.id, vec, "skills", k=10, min_years=3.0, eligible_graduation_years=[2025, 2026])
+    assert [row[0].resume_id for row in results] == [keep.id]
+
+
+def test_search_by_vector_years_epsilon_and_zero_min(make_company):
+    company = make_company("SQL Filter Eps Co")
+    cand = add_candidate(company.id, "Cand", "eps@example.com")
+    almost_one = add_resume(company.id, cand.id, {"source": "upload", "years_experience": 0.9999999})
+    vec = [1.0] + [0.0] * 383
+    add_resume_embedding(company.id, almost_one.id, "skills", vec)
+
+    assert len(search_by_vector(company.id, vec, "skills", k=5, min_years=1.0)) == 1
+    assert len(search_by_vector(company.id, vec, "skills", k=5, min_years=0.0, eligible_graduation_years=[])) == 1
